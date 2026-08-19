@@ -1,0 +1,11 @@
+{
+  "site_field": "site",
+  "date_field": "date",
+  "metrics": {
+    "fuel_gallons":    {"label": "Fuel gal",      "alert_pct": 15},
+    "fuel_margin_cpg": {"label": "Margin ¢/gal",  "alert_pct": 12, "agg": "mean"},
+    "store_sales":     {"label": "Store $",       "alert_pct": 15},
+    "store_txns":      {"label": "Store txns",    "alert_pct": 15},
+    "wash_count":      {"label": "Washes",        "alert_pct": 20}
+  }
+}
